@@ -1,7 +1,7 @@
 /* Cartoncino crema, inchiostri litografici, tramonto da luna park. Una sola palette, di sera, in entrambi i temi. */
 :root{color-scheme:light;--paper:#fbf4e2;--paper2:#efdfba;--ink:#33202c;--red:#c9302f;--redd:#8d1728;--teal:#23707b;--gold:#f6c04a;--dusk:#2f2a55;--d:"Playfair Display SC","Copperplate",Georgia,serif;--t:"Alegreya Sans","Gill Sans",sans-serif}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
-html,body{height:100%}body{margin:0;background:var(--dusk);color:var(--ink);font:500 17px/1.35 var(--t);overflow:hidden;font-variant-ligatures:none;font-variant-numeric:lining-nums;user-select:none;-webkit-user-select:none}
+html,body{height:100%}body{margin:0;background:var(--dusk);color:var(--ink);font:500 17px/1.35 var(--t);overflow:hidden;user-select:none;-webkit-user-select:none}
 [hidden]{display:none!important}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 #bg{position:fixed;inset:0;background:url(art/bg-tall.webp) 50% 60%/cover}#bg::after{content:"";position:absolute;inset:0;background:linear-gradient(#2f2a55aa,#2f2a5500 30%,#3a214000 60%,#2c1732cc);transition:background .6s}
 @media(min-aspect-ratio:1/1){#bg{background-image:url(art/bg-wide.webp)}}
@@ -54,3 +54,12 @@ header{display:flex;align-items:center;gap:4px;color:var(--paper);height:42px}he
 .of{display:flex;align-items:center;gap:10px;width:100%;padding:7px 10px 7px 7px;margin-top:8px;border-radius:12px;background:var(--paper2);font-weight:700;text-align:left;min-height:54px}.of img{width:42px;border-radius:8px}.of b{margin-left:auto;font:900 22px/1 var(--d);white-space:nowrap}.of i.up{font-style:normal;font-size:15px;color:#1d6b3a}.of i.dn{font-style:normal;font-size:15px;color:var(--red)}.of.me{background:var(--gold)}ol{margin:0;padding-left:22px}li{margin-bottom:8px}
 @media(max-height:600px){#merc img{width:42px}.rv .m{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* il font unisce "fi" in una legatura minuscola; "font:" azzera queste proprietà, quindi serve !important */
+*{font-variant-ligatures:none!important;font-variant-numeric:lining-nums!important}
+/* finestre basse e larghe */
+@media(max-height:680px) and (min-width:700px){
+#home{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;align-content:center;align-items:center;gap:18px 24px}#home h1{font-size:clamp(46px,7.5vw,78px)}#fan{grid-column:2;grid-row:1/3;height:80vh}#fan .card{--w:min(20vw,38vh,210px);bottom:22%}
+#mid .card{--w:min(44cqw,92cqh,230px)}#mid .deck{--w:min(34cqw,80cqh,180px)}.slot{width:min(44cqw,60cqh,230px)}#mid .auc{display:flex;align-items:center;gap:18px}#prz:empty{display:none}#prz:empty+#merc{grid-column:1/3}#mid .lot .card,#mid .lot.n1 .card{--w:min(20cqw,58cqh,170px)}#mid .deck,.dk .card{--w:min(34cqw,58cqh,180px)!important}
+.rv{grid-template-columns:auto auto;justify-content:center;column-gap:8px;text-align:left;justify-items:start}.rv img{width:48px;grid-row:1/3}.rv span{align-self:end}.rv .m{grid-column:1/3;display:flex}
+#stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);column-gap:20px}#prz{align-self:center}#merc{align-self:center}#mid{grid-column:1/3}
+.pz .card{--w:42px}.pz:first-child .card{--w:48px}#hand{--hw:min(20vw,13vh,84px)}#me{position:absolute;left:0;bottom:0;max-width:calc(50% - 230px);flex-wrap:wrap}#me span{margin:0;text-align:left}}

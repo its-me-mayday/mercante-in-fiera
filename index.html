@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Mercante in fiera</title>
+<meta name="claude:search" content="Gioco di carte Mercante in fiera, il classico gioco natalizio italiano, da giocare da soli contro avversari guidati dal computer. Si comprano carte all'asta, si contratta e si spera che le proprie restino fino ai premi. Quaranta carte illustrate in stile litografia vintage, luna park al tramonto, animazioni e musica d'organetto.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Playfair+Display+SC:wght@700;900&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="bg"></div><div id="awn"></div>
+<main id="home">
+  <h1>Mercante<br>in fiera</h1>
+  <div id="fan"></div>
+  <div class="setup"><fieldset id="nr"><legend>Quanti avversari?</legend><button data-n="3">3</button><button data-n="4">4</button><button data-n="5">5</button></fieldset>
+  <button class="big" id="go">Apri la fiera</button>
+  <p class="row"><button class="txt" id="cont" hidden>Riprendi</button><button class="txt" id="rules">Come si gioca</button><button class="txt" id="album">Sfoglia le carte</button></p></div>
+</main>
+<main id="game" hidden>
+  <header><button id="quit" aria-label="Torna al menu"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span id="rd"></span><div id="pot"><i class="coin"></i><b>0</b><small>montepremi</small></div><button id="reg" aria-label="Tutte le carte"><svg viewBox="0 0 24 24"><path d="M5 4h5v7H5zM14 4h5v7h-5zM5 14h5v6H5zM14 14h5v6h-5z"/></svg></button><button id="snd" aria-label="Audio"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 9q2 3 0 6M18.500 6.500q4 5.500 0 11"/></svg></button></header>
+  <section id="riv"></section>
+  <section id="stage"><div id="prz"></div><div id="merc"><img src="art/p-mercante.webp" alt="Il Mercante"><p id="say" aria-live="polite"></p></div><div id="mid"></div></section>
+  <section id="act"></section>
+  <section id="mine"><div id="hand"></div><div id="me"><img src="art/p-tu.webp" alt=""><i class="coin"></i><b id="mc">0</b><span id="odds"></span></div></section>
+</main>
+<div id="dim"></div><div id="spot"></div><canvas id="fx"></canvas><div id="sheet" hidden></div>
+<script src="rules.js"></script><script src="fx.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,7 @@
+{
+  "name": "mercante-in-fiera-tools",
+  "private": true,
+  "type": "module",
+  "scripts": { "art": "node render.mjs && python3 paint.py" },
+  "dependencies": { "playwright": "1.63.0" }
+}
